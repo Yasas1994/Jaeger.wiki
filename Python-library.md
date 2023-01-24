@@ -32,7 +32,7 @@ predictions=model.predict(input,stride=2048,fragsize=2048,batch=100)
  'window_summary': ['9V', '5n']}
  
 ```
-This dictionary can be easily converted to a pandas dataframe using DataFrame.from_dict() method
+This dictionary can be easily converted to a pandas dataframe using ```DataFrame.from_dict()``` method
 ```
 import pandas as pd
 df = DataFrame.from_dict(predictions)
