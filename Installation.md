@@ -44,7 +44,9 @@ conda activate jaeger #or source activate path/to/jaeger/env depending on your c
 pip install tensorflow==2.5 numpy==1.19.5 tqdm==4.64.0 biopython==1.78
 
 ````
-
+### What if Jaeger is not detecting GPU?
+see here for more information
+https://saturncloud.io/blog/how-to-troubleshoot-tensorflow-not-detecting-gpu/
 
 ### Setting up the environment (Apple silicon)
 
